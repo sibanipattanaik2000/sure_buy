@@ -846,7 +846,7 @@ function ReviewsSection() {
         <div className="mb-6 flex flex-col gap-1 sm:flex-row sm:items-end sm:justify-between">
           <div>
             <h2 className="text-2xl font-black text-black sm:text-3xl">
-              People who bought from us.
+              Our Happy Customers ❤️{" "}
             </h2>
             <p className="mt-1 text-sm text-gray-500">
               Real customer experiences...
