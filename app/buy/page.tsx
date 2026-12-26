@@ -614,7 +614,7 @@ export default function BuyPage() {
             </p>
 
             <h1 className="mt-2 text-2xl font-black tracking-tight sm:text-4xl md:text-5xl">
-              Find tech you&apos;ll love
+              Find Tech You&apos;ll Love
             </h1>
 
             <p className="mt-2 max-w-2xl text-xs leading-5 text-gray-500 sm:mt-3 sm:text-sm">
