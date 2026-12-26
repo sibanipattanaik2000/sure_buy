@@ -307,7 +307,7 @@ export default function ProductDetailsPage() {
   ======================================================= */
 
   useEffect(() => {
-    if (!product ) return;
+    if (!product) return;
 
     let cancelled = false;
     let interval: ReturnType<typeof setInterval> | undefined;
@@ -1164,6 +1164,14 @@ export default function ProductDetailsPage() {
                     </div>
                   )}
                 </div>
+                {/* OUT OF STOCK OVERLAY */}
+                {isOutOfStock && (
+                  <div className="pointer-events-none absolute inset-3 z-30 flex items-center justify-center rounded-2xl bg-black/40 backdrop-blur-[2px]">
+                    <span className="block w-full bg-white/80 px-3 py-2 text-center text-[8px] font-black tracking-[0.18em] text-red-600 shadow-lg sm:px-4 sm:py-2.5 sm:text-xs">
+                      OUT OF STOCK
+                    </span>
+                  </div>
+                )}
               </div>
 
               {/* IMAGE / VIDEO THUMBNAILS */}

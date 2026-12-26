@@ -84,6 +84,7 @@ type Product = {
   color: string;
   media: ProductMedia;
   active: boolean;
+  stock: number;
 };
 
 const API_BASE_URL =
@@ -143,6 +144,10 @@ const normalizeProduct = (product: ApiProduct): Product => {
     rating: Number(product.rating ?? 0),
     reviews: Number(product.reviewCount ?? product.reviewsCount ?? 0),
     warranty: product.warranty || "Warranty included",
+    stock: variants.reduce(
+      (total, variant) => total + Math.max(0, Number(variant.stock ?? 0)),
+      0,
+    ),
     color: firstVariant?.color || "",
     media: selectedMedia
       ? {
@@ -222,6 +227,14 @@ function ProductCard({
                 sizes="(max-width: 640px) 50vw, 320px"
                 className="h-full w-full object-contain"
               />
+            )}
+            {/* OUT OF STOCK OVERLAY */}
+            {product.stock <= 0 && (
+              <div className="pointer-events-none absolute inset-0 z-20 flex items-center justify-center bg-black/45 backdrop-blur-[2px]">
+                <span className="bg-white/80 px-3 py-2 text-center text-[8px] font-black tracking-[0.18em] text-red-600 shadow-lg sm:px-4 sm:py-2.5 sm:text-xs">
+                  OUT OF STOCK
+                </span>
+              </div>
             )}
           </div>
 
