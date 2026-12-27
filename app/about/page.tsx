@@ -41,7 +41,7 @@ export default function AboutPage() {
                 <br />
                 now made simpler{" "}
                 <span className="bg-gradient-to-r from-gray-900 via-black to-gray-700 bg-clip-text text-transparent">
-                  online.
+                  online
                 </span>
               </h1>
 
@@ -235,7 +235,7 @@ export default function AboutPage() {
             <h2 className="mt-3 text-3xl font-black tracking-[-0.025em] text-gray-950 sm:text-4xl">
               Experience you can
               <br />
-              actually trust.
+              actually trust
             </h2>
           </div>
 
@@ -284,9 +284,9 @@ export default function AboutPage() {
             </p>
 
             <h2 className="mt-3 text-3xl font-black tracking-[-0.025em] text-gray-950 sm:text-4xl">
-              Focused on one city
+            Focused on quality, trust and
               <br />
-              and one category.
+              bringing better choices closer to you
             </h2>
 
             <p className="mt-5 text-base leading-7 text-gray-500">
