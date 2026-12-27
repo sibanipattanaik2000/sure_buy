@@ -284,7 +284,7 @@ export default function AboutPage() {
             </p>
 
             <h2 className="mt-3 text-3xl font-black tracking-[-0.025em] text-gray-950 sm:text-4xl">
-            Focused on quality, trust and
+            Focused on quality and
               <br />
               bringing better choices closer to you
             </h2>
