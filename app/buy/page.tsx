@@ -607,7 +607,7 @@ export default function BuyPage() {
     <main className="min-h-screen bg-white text-black">
       {/* Hero and search */}
       <section className="border-b border-gray-200 bg-white">
-        <div className="mx-auto max-w-7xl px-3 py-7 sm:px-5 sm:py-9 lg:px-8">
+        <div className="mx-auto max-w-8xl px-3 py-7 sm:px-5 sm:py-9 lg:px-8">
           <div className="max-w-3xl">
             <p className="text-[10px] font-extrabold uppercase tracking-[0.2em] text-gray-500 sm:text-xs">
               PhoneBhai Marketplace
@@ -662,7 +662,7 @@ export default function BuyPage() {
       </section>
 
       {/* Products and filters */}
-      <section className="mx-auto max-w-7xl px-3 py-5 sm:px-5 sm:py-7 lg:px-8">
+      <section className="mx-auto max-w-8xl px-3 py-5 sm:px-5 sm:py-7 lg:px-8">
         <button
           type="button"
           onClick={() => setMobileFilters((current) => !current)}
