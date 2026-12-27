@@ -687,7 +687,8 @@ export default function BuyPage() {
           />
         </button>
 
-        <div className="grid grid-cols-1 gap-4 lg:grid-cols-[220px_minmax(0,1fr)] lg:gap-5">
+        <div className="grid grid-cols-1 gap-4 lg:grid-cols-[280px_minmax(0,1fr)] lg:gap-6">
+          {" "}
           {/* Filter sidebar */}
           <aside className={`${mobileFilters ? "block" : "hidden"} lg:block`}>
             <div className="overflow-hidden rounded-xl border border-gray-200 bg-white lg:sticky lg:top-24 sm:rounded-2xl">
@@ -906,7 +907,6 @@ export default function BuyPage() {
               </div>
             </div>
           </aside>
-
           {/* Product listing */}
           <div className="min-w-0">
             <div className="mb-4 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
